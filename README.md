@@ -1,2 +1,2 @@
 # Flappy_bird_game
-Developed an AI-powered Flappy Bird game using Reinforcement Learning (DQN), where an intelligent agent learns to play autonomously through trial and error, optimizing its decisions to avoid obstacles and maximize scores.
+Developed an AI-powered Flappy Bird game using Reinforcement Learning (DQN), enabling an agent to learn gameplay autonomously through trial and error, avoid obstacles, and maximize its score.
